@@ -1,24 +1,28 @@
-# İnternet Programcılığı II · Ders Notları
+# Serkan Akan · Akademik Ders Portalı
 
-Öğr. Gör. Serkan Akan'ın İnternet Programcılığı II dersi için hazırlanan PHP ve programlama materyalleri.
+Bu GitHub Pages alanı öğrencilerim için ders akışlarını, haftalık çalışma özetlerini ve uygulama etkinliklerini bir araya getirir.
 
-## Ders sayfası
+## Ders portalı
 
-[index.html dosyasından haftalık içerik kataloğunu açın](index.html).
+- [Ders kataloğunu aç](https://serkan-akan.github.io/internetprogramciligi2.github.io/dersler/)
+- [Canlı site ana sayfası](https://serkan-akan.github.io/internetprogramciligi2.github.io/)
 
-## Depoda bulunan ders notları
+## Dersler
 
-| Hafta | Başlık |
-|---:|---|
-| 1 | PHP veri türleri |
-| 2 | Nesne yönelimli programlama |
+1. Programlama Temelleri
+2. Sanallaştırma ve Bulut Teknolojileri
+3. Veri Tabanı I ve II
+4. Veritabanı Sorgulama Dilleri
+5. Veri Tabanı Uygulamaları
+6. Web Tasarımı ve Web Tasarımının Temelleri
+7. Nesne Tabanlı Programlama I ve II
 
-Katalog yalnızca depoda bulunan haftalık içeriklere bağlantı verir. Yeni notlar eklendikçe güncellenir.
+Her ders sayfasında Bologna'daki 14 haftalık konu akışı, kısa konu özeti, uygulama görevi, öz değerlendirme sorusu ve kişisel ilerleme araçları bulunur. Tamamlanan haftalar ve öğrenci notları tarayıcının yerel depolamasında tutulur; başka cihazlara otomatik aktarılmaz.
 
-## Yerel görüntüleme
+## Kaynak ve güncelleme
 
-Depoyu bilgisayarınıza indirin ve `index.html` dosyasını bir tarayıcıda açın. Site, ek kurulum gerektirmeyen HTML ve CSS dosyalarından oluşur.
+Resmî ders planları [Dumlupınar Üniversitesi Bologna Bilgi Paketi](https://obs.dpu.edu.tr/oibs/bologna/) üzerinden takip edilmelidir. Buradaki açıklama ve etkinlikler ders çalışmaya yardımcı ek materyallerdir; üniversitenin resmî duyurularının yerine geçmez.
 
----
+## Teknoloji
 
-**Öğretim elemanı:** Öğr. Gör. Serkan Akan · **Dil:** Türkçe
+GitHub Pages üzerinde çalışan statik HTML, CSS ve JavaScript. Ek paket veya hesap gerektirmez.
