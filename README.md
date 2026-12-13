@@ -1,28 +1,25 @@
 # Serkan Akan · Akademik Ders Portalı
 
-Bu GitHub Pages alanı öğrencilerim için ders akışlarını, haftalık çalışma özetlerini ve uygulama etkinliklerini bir araya getirir.
+Öğrenciler için Bologna haftalık akışları, özgün ders anlatımları ve uygulama alanları.
 
-## Ders portalı
+## Öğrenci portalı
 
-- [Ders kataloğunu aç](https://serkan-akan.github.io/internetprogramciligi2.github.io/dersler/)
-- [Canlı site ana sayfası](https://serkan-akan.github.io/internetprogramciligi2.github.io/)
+[10 derslik kataloğu aç](https://serkan-akan.github.io/internetprogramciligi2.github.io/)
 
-## Dersler
+Katalogdaki **Veri Tabanı I** ve **Nesne Tabanlı Programlama I** bağlantıları, konu anlatımı, çözümlü örnek, uygulama, öz değerlendirme ve kişisel ilerleme araçları içeren ayrı çalışma alanlarına gider:
 
-1. Programlama Temelleri
-2. Sanallaştırma ve Bulut Teknolojileri
-3. Veri Tabanı I ve II
-4. Veritabanı Sorgulama Dilleri
-5. Veri Tabanı Uygulamaları
-6. Web Tasarımı ve Web Tasarımının Temelleri
-7. Nesne Tabanlı Programlama I ve II
+- [Veri Tabanı I · 14 haftalık çalışma alanı](https://serkan-akan.github.io/Veritabani_1.github.io/)
+- [Nesne Tabanlı Programlama I · 14 haftalık çalışma alanı](https://serkan-akan.github.io/NesneTabanliProgramlama1/)
 
-Her ders sayfasında Bologna'daki 14 haftalık konu akışı, kısa konu özeti, uygulama görevi, öz değerlendirme sorusu ve kişisel ilerleme araçları bulunur. Tamamlanan haftalar ve öğrenci notları tarayıcının yerel depolamasında tutulur; başka cihazlara otomatik aktarılmaz.
+Diğer derslerin mevcut haftalık sayfaları katalogdan açılır. İçerikler ders çalışmaya yardımcı özgün materyallerdir; resmî duyuruların yerine geçmez.
 
-## Kaynak ve güncelleme
+## İçerik ilkeleri
 
-Resmî ders planları [Dumlupınar Üniversitesi Bologna Bilgi Paketi](https://obs.dpu.edu.tr/oibs/bologna/) üzerinden takip edilmelidir. Buradaki açıklama ve etkinlikler ders çalışmaya yardımcı ek materyallerdir; üniversitenin resmî duyurularının yerine geçmez.
+Ders konu sıraları DPÜ Bologna Bilgi Paketiyle eşleştirilir. Açıklamalar, kod örnekleri ve sorular bu çalışma alanları için hazırlanır; üçüncü taraf sitelerin metinleri, soru bankaları veya tasarımları kopyalanmaz. İlerleme, notlar ve yanıtlar yalnızca öğrencinin tarayıcısında saklanır.
 
-## Teknoloji
+- [DPÜ Bologna Bilgi Paketi](https://obs.dpu.edu.tr/oibs/bologna/)
+- [KTBMYO ders içerikleri](https://ktbmyo.dpu.edu.tr/tr/index/sayfa/6620/ders-icerikleri)
 
-GitHub Pages üzerinde çalışan statik HTML, CSS ve JavaScript. Ek paket veya hesap gerektirmez.
+## Teknik yapı
+
+GitHub Pages üzerinde statik HTML, CSS ve JavaScript. Harici paket veya öğrenci hesabı gerektirmez.
