@@ -13,7 +13,7 @@ Bu klasör, ana katalogdaki sekiz ders için 14 haftalık etkileşimli öğrenme
 - [Nesne Tabanlı Programlama II](index.html?ders=nesne-tabanli-programlama-ii) · 515014182
 - [Veri Tabanı Uygulamaları](index.html?ders=veritabani-uygulamalari) · 518112764
 
-Her haftada kazanımlar, konu anlatımı, örnek, adım adım inceleme, sık hata, uygulama, çoktan seçmeli öz değerlendirme ve yerel çalışma notu bulunur. Tamamlanma, not ve yanıt bilgisi öğrencinin tarayıcısında tutulur; sunucuya gönderilmez.
+Her haftada kazanımlar, konu anlatımı, örnek, adım adım inceleme, sık hata, uygulama, çoktan seçmeli öz değerlendirme ve yerel çalışma notu; ayrıca 14 soruluk süreli sınav provası bulunur. Tamamlanma, not ve yanıt bilgisi öğrencinin tarayıcısında tutulur; sunucuya gönderilmez.
 
 İçerik sırası Bologna Bilgi Paketiyle eşleştirilmiş; açıklamalar ve örnekler bu öğrenci alanı için hazırlanmıştır. Harici eğitim sitelerinin metinleri, soru bankaları veya görünümü kopyalanmamıştır.
 
