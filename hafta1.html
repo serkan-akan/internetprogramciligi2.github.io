@@ -1,0 +1,115 @@
+<!DOCTYPE html>  
+<html lang="tr">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>PHP Home</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body class="lesson-page">
+<a class="back-link" href="index.html">← İnternet Programcılığı II ana sayfası</a>  
+
+<h1>PHP Home</h1>  
+<p>PHP (Hypertext Preprocessor), dinamik web sayfaları oluşturmak için kullanılan popüler bir sunucu taraflı betik dilidir.</p>  
+
+<h2>PHP Veri Türleri</h2>  
+
+<h3>1️⃣ String Veri Türü</h3>  
+<p>Metin (String) veri türü, çift veya tek tırnak içinde yazılan karakter dizilerini ifade eder.</p>  
+<pre><code class="language-php"><span class="keyword">$stringDeger</span> = <span class="string">"Merhaba, PHP!"</span>;  
+<span class="keyword">echo</span> <span class="string">"Değer: "</span> . $stringDeger;  
+<span class="keyword">echo</span> <span class="string">"Uzunluk: "</span> . <span class="variable">strlen</span>($stringDeger);  
+<span class="keyword">echo</span> <span class="string">"Büyük Harf: "</span> . <span class="variable">strtoupper</span>($stringDeger);  
+<span class="keyword">echo</span> <span class="string">"Küçük Harf: "</span> . <span class="variable">strtolower</span>($stringDeger);</code></pre>  
+
+<h3>2️⃣ Integer Veri Türü</h3>  
+<p>Tam sayı (Integer) veri türü, ondalık kısmı olmayan sayıları ifade eder.</p>  
+<pre><code class="language-php"><span class="keyword">$tamsayi</span> = 42;  
+<span class="keyword">echo</span> <span class="string">"Değer: "</span> . $tamsayi;  
+<span class="keyword">echo</span> <span class="string">"Türü: "</span> . <span class.variable>gettype</span>($tamsayi);  
+<span class="keyword">echo</span> <span class="string">"İki Katı: "</span> . ($tamsayi * 2);</code></pre>  
+
+<h3>3️⃣ Float (Ondalıklı Sayı) Veri Türü</h3>  
+<p>Float veri türü, ondalıklı sayıları ifade eder.</p>  
+<pre><code class="language-php"><span class="keyword">$ondalikliSayi</span> = 3.1415;  
+<span class="keyword">echo</span> <span class="string">"Değer: "</span> . $ondalikliSayi;  
+<span class="keyword">echo</span> <span class="string">"Yuvarlanmış: "</span> . <span class="variable">round</span>($ondalikliSayi, 2);  
+<span class="keyword">echo</span> <span class="string">"Türü: "</span> . <span class="variable">gettype</span>($ondalikliSayi);</code></pre>  
+
+<h3>4️⃣ Boolean (Mantıksal Değer) Veri Türü</h3>  
+<p>Boolean veri türü, sadece "true" (doğru) veya "false" (yanlış) değerlerini alır.</p>  
+<pre><code class="language-php"><span class="keyword">$dogruMu</span> = <span class="keyword">true</span>;  
+<span class="keyword">$yanlisMi</span> = <span class="keyword">false</span>;  
+<span class="keyword">echo</span> <span class="string">"Doğru mu?: "</span> . ($dogruMu ? <span class="string">"Evet"</span> : <span class="string">"Hayır"</span>);  
+<span class="keyword">echo</span> <span class="string">"Yanlış mı?: "</span> . ($yanlisMi ? <span class="string">"Evet"</span> : <span class="string">"Hayır"</span>);</code></pre>  
+
+<h3>5️⃣ Array (Dizi) Veri Türü</h3>  
+<p>Diziler (Array), birden fazla değeri tek bir değişkende saklamamıza olanak tanır.</p>  
+<pre><code class="language-php"><span class="keyword">$dizi</span> = <span class="variable">array</span>(<span class="string">"PHP"</span>, <span class="string">"JavaScript"</span>, <span class="string">"Python"</span>);  
+<span class="variable">print_r</span>($dizi);  
+<span class="keyword">echo</span> <span class="string">"İlk Eleman: "</span> . $dizi[0];  
+<span class="keyword">echo</span> <span class="string">"Son Eleman: "</span> . <span class="variable">end</span>($dizi);</code></pre>  
+
+<h3>6️⃣ Associative Array (Anahtar-Değer Dizisi)</h3>  
+<p>Anahtar-Değer dizileri, her değerin belirli bir anahtar ile eşleştirildiği özel dizilerdir.</p>  
+<pre><code class="language-php"><span class="keyword">$ogrenci</span> = <span class="variable">array</span>(<span class="string">"ad"</span> => <span class="string">"Ahmet"</span>, <span class="string">"yas"</span> => 21, <span class="string">"bolum"</span> => <span class="string">"Bilgisayar"</span>);  
+<span class variable="">print_r</span>($ogrenci);  
+<span class="keyword">echo</span> <span class="string">"Öğrencinin Adı: "</span> . $ogrenci[<span class="string">"ad"</span>];</code></pre>  
+
+<h3>7️⃣ Çok Boyutlu Dizi</h3>  
+<p>Birçok alt diziden oluşan çok boyutlu diziler, birden fazla ilişkili veriyi bir arada tutmamıza yardımcı olur.</p>  
+<pre><code class="language-php"><span class="keyword">$sinif</span> = <span class="variable">array</span>(  
+    <span class="variable">array</span>(<span class="string">"ad"</span> => <span class="string">"Ali"</span>, <span class="string">"not"</span> => 85),  
+    <span class="variable">array</span>(<span class="string">"ad"</span> => <span class="string">"Veli"</span>, <span class="string">"not"</span> => 90),  
+    <span class="variable">array</span>(<span class="string">"ad"</span> => <span class="string">"Ayşe"</span>, <span class="string">"not"</span> => 78)  
+);  
+<span class="keyword">foreach</span> ($sinif <span class="keyword">as</span> $ogr) {  
+    <span class="keyword">echo</span
+        <pre><code class="language-php">  
+            <span class="keyword">echo</span> "<br>" . $ogr['ad'] . " - Notu: " . $ogr['not'] . "<br>";  
+        }  
+        </code></pre>  
+        
+        <h3>8️⃣ Object (Nesne) Veri Türü</h3>  
+        <p>PHP'de nesneler (Object), sınıflardan oluşturulan ve özellikler ile metotlar içeren veri türleridir.</p>  
+        <pre><code class="language-php">  
+        <span class="keyword">class</span> <span class="variable">Araba</span> {  
+            <span class="keyword">public</span> $marka;  
+            <span class="keyword">public</span> $model;  
+        
+            <span class="keyword">public function</span> <span class="variable">__construct</span>($marka, $model) {  
+                $<span class="variable">this</span>->marka = $marka;  
+                $<span class="variable">this</span>->model = $model;  
+            }  
+        
+            <span class="keyword">public function</span> <span class="variable">arabaBilgi</span>() {  
+                <span class="keyword">return</span> "Araba: $this->marka $this->model";  
+            }  
+        }  
+        
+        $benimArabam = <span class="keyword">new</span> <span class="variable">Araba</span>("Toyota", "Corolla");  
+        <span class="keyword">echo</span> "<br>" . $benimArabam->arabaBilgi() . "<br>";  
+        </code></pre>  
+        
+        <h3>9️⃣ NULL Veri Türü</h3>  
+        <p>NULL veri türü, değişkenin herhangi bir değer içermediğini gösterir.</p>  
+        <pre><code class="language-php">  
+        <span class="keyword">$nullDeger</span> = <span class="keyword">NULL</span>;  
+        <span class="keyword">echo</span> <span class="string">"Değer: "</span> . <span class.variable>var_export</span>($nullDeger, <span class.string>true</span>);  
+        </code></pre>  
+        
+        <h3>🔟 Resource Veri Türü (Dosya İşlemi)</h3>  
+        <p>Resource veri türü, harici kaynaklarla (dosya, veritabanı vb.) yapılan işlemleri temsil eder.</p>  
+        <pre><code class="language-php">  
+        <span class="keyword">$dosya</span> = <span class="variable">fopen</span>("ornek.txt", "w"); // Dosya açma işlemi  
+        <span class="keyword">if</span> ($dosya) {  
+            <span class="variable">fwrite</span>($dosya, <span class="string">"PHP ile Dosya İşlemleri\n"</span>);  
+            <span class="variable">fclose</span>($dosya);  
+            <span class="keyword">echo</span> "<br>Dosya başarıyla oluşturuldu ve yazıldı.<br>";  
+        } <span class="keyword">else</span> {  
+            <span class="keyword">echo</span> "<br>Dosya oluşturulamadı.<br>";  
+        }  
+        </code></pre>  
+        
+        </body>  
+        </html>  

@@ -1,0 +1,120 @@
+<!DOCTYPE html>  
+<html lang="tr">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Nesne Tabanlı Programlama (OOP)</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body class="lesson-page">
+<a class="back-link" href="index.html">← İnternet Programcılığı II ana sayfası</a>  
+
+<h1>Nesne Tabanlı Programlama (OOP)</h1>  
+<p>Nesne Tabanlı Programlama (OOP), yazılım geliştirmede kodun daha düzenli, bakımı kolay ve yeniden kullanılabilir olmasını sağlamak için kullanılan bir programlama paradigma biçimidir. OOP'nin temel kavramlarını ve yapısını sırasıyla açıklayalım:</p>  
+
+<h2>Temel Kavramlar</h2>  
+
+<h3>Sınıf (Class)</h3>  
+<p>Sınıflar, nesnelerin temelini oluşturan şablonlardır. Bir nesnenin sahip olduğu özellikleri ve davranışları tanımlar. Örnek:</p>  
+<pre><code class="language-php"><span class="keyword">class</span> <span class="variable">Araba</span> {  
+    <span class="keyword">public</span> $marka;  
+    <span class="keyword">public</span> $model;  
+    <span class="keyword">public</span> $renk;  
+
+    <span class="keyword">public function</span> <span class="variable">__construct</span>($marka, $model, $renk) {  
+        $<span class="variable">this</span>->marka = $marka;  
+        $<span class="variable">this</span>->model = $model;  
+        $<span class="variable">this</span>->renk = $renk;  
+    }  
+}  
+</code></pre>  
+
+<h3>Nesne (Object)</h3>  
+<p>Nesneler, sınıflardan oluşturulmuş somut varlıklardır. Nesneler, sınıfların çoklu örnekleridir. Örnek:</p>  
+<pre><code class="language-php">$araba1 = <span class="keyword">new</span> <span class="variable">Araba</span>(<span class="string">'Toyota'</span>, <span class="string">'Corolla'</span>, <span class="string">'Kırmızı'</span>);</code></pre>  
+
+<h3>Kapsülleme (Encapsulation)</h3>  
+<p>Verilerin sınıf içerisinde korunmasını ve dışarıdan erişilmesini kısıtlamayı sağlar. Sınıf içindeki özellikler genellikle <code>private</code> veya <code>protected</code> olarak tanımlanır. Örnek:</p>  
+<pre><code class="language-php"><span class="keyword">class</span> <span class="variable">Araba</span> {  
+    <span class="keyword">private</span> $marka;  
+
+    <span class="keyword">public function</span> <span class="variable">setMarka</span>($marka) {  
+        $<span class="variable">this</span>->marka = $marka;  
+    }  
+
+    <span class="keyword">public function</span> <span class="variable">getMarka</span>() {  
+        <span class="keyword">return</span> $<span class="variable">this</span>->marka;  
+    }  
+}  
+</code></pre>  
+
+<h3>Kalıtım (Inheritance)</h3>  
+<p>Bir sınıfın özelliklerini ve metotlarını başka bir sınıfa aktarmasını sağlar. Bu sayede kod tekrarını azaltır. Örnek:</p>  
+<pre><code class="language-php"><span class="keyword">class</span> <span class="variable">ElektrikliAraba</span> <span class="keyword">extends</span> <span class="variable">Araba</span> {  
+    <span class="keyword">public</span> $pilSüresi;  
+
+    <span class="keyword">public function</span> <span class="variable">__construct</span>($marka, $model, $renk, $pilSüresi) {  
+        <span class="variable">parent</span>::<span class="variable">__construct</span>($marka, $model, $renk);  
+        $<span class="variable">this</span>->pilSüresi = $pilSüresi;  
+    }  
+}  
+</code></pre>  
+
+<h3>Polimorfizm (Polymorphism)</h3>  
+<p>Farklı nesnelerin aynı metodu farklı şekillerde kullanabilmesini sağlar. Genelde alt sınıflar aynı isme sahip metotlar tanımlayarak kullanılır. Örnek:</p>  
+<pre><code class="language-php"><span class="keyword">class</span> <span class="variable">Araba</span> {  
+    <span class="keyword">public function</span> <span class="variable">arabaHızı</span>() {  
+        <span class="keyword">return</span> <span class="string'>"Araba hızı belirtilmedi."</span>;  
+    }  
+}  
+
+<span class="keyword">class</span> <span class="variable">ElektrikliAraba</span> <span class="keyword">extends</span> <span class="variable">Araba</span> {  
+    <span class="keyword">public function</span> <span class="variable">arabaHızı</span>() {  
+        <span class="keyword">return</span> <span class="string'>"Elektrikli araba hızı: 150 km/s'</span>;  
+    }  
+}  
+</code></pre>  
+
+<h2>Bir Uygulama Örneği</h2>  
+<p>Aşağıda OOP kavramlarını kullanarak basit bir araç yönetim sistemi örneği verilmiştir:</p>  
+<pre><code class="language-php"><span class="keyword">class</span> <span class="variable">Araba</span> {  
+    <span class="keyword">protected</span> $marka;  
+    <span class="keyword">protected</span> $model;  
+    <span class="keyword">protected</span> $renk;  
+
+    <span class="keyword">public function</span> <span class="variable">__construct</span>($marka, $model, $renk) {  
+        $<span class="variable">this</span>->marka = $marka;  
+        $<span class="variable">this</span>->model = $model;  
+        $<span class="variable">this</span>->renk = $renk;  
+    }  
+
+    <span class="keyword">public function</span> <span class="variable">arabaBilgi</span>() {  
+        <span class="keyword">return</span> <span class="string">'Bu araba bir '</span> . $<span class="variable">this</span>->renk . <span class="string">' '</span> . $<span class="variable">this</span>->marka . <span class="string">' '</span> . $<span class="variable">this</span>->model . <span class="string>'.'</span>;  
+    }  
+}  
+
+<span class="keyword">class</span> <span class="variable">ElektrikliAraba</span> <span class="keyword">extends</span> <span class="variable">Araba</span> {  
+    <span class="keyword">private</span> $pilSüresi;  
+
+    <span class="keyword">public function</span> <span class="variable">__construct</span>($marka, $model, $renk, $pilSüresi) {  
+        <span class="variable">parent</span>::<span class="variable">__construct</span>($marka, $model, $renk);  
+        $<span class="variable">this</span>->pilSüresi = $pilSüresi;  
+    }  
+
+    <span class="keyword">public function</span> <span class="variable">arabaBilgi</span>() {  
+        <span class="keyword">return</span> parent::<span class="variable">arabaBilgi</span>() . <span class="string>' Pil süresi: '</span> . $<span class="variable">this</span>->pilSüresi . <span class="string>' saat.'</span>;  
+    }  
+}  
+
+// Nesneler oluşturma  
+$araba1 = <span class="keyword">new</span> <span class="variable">Araba</span>(<span class="string>'Toyota'</span>, <span class="string>'Corolla'</span>, <span class="string>'Kırmızı'</span>);  
+$araba2 = <span class="keyword">new</span> <span class="variable">ElektrikliAraba</span>(<span class="string>'Tesla'</span>, <span class="string>'Model S'</span>, <span class="string>'Beyaz'</span>, 15);  
+
+// Bilgileri yazdırma  
+<span class="keyword">echo</span> $araba1-><span class="variable">arabaBilgi</span>(); <span class="comment>// Çıktı: Bu araba bir kırmızı Toyota Corolla.</span>  
+<span class="keyword">echo</span> <span class="string>'&lt;br&gt;'</span>;  
+<span class="keyword">echo</span> $araba2-><span class="variable">arabaBilgi</span>(); <span class="comment">// Çıktı: Bu araba bir beyaz Tesla Model S. Pil süresi: 15 saat.</span>  
+</code></pre>  
+
+</body>  
+</html>
