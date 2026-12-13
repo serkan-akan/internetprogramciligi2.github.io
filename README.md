@@ -6,7 +6,7 @@
 
 [10 derslik kataloğu aç](https://serkan-akan.github.io/internetprogramciligi2.github.io/)
 
-Sekiz dersin katalog bağlantıları 14 haftalık çalışma alanına gider. Her haftada konu anlatımı, örnek, uygulama, öz değerlendirme ve tarayıcıda saklanan kişisel ilerleme araçları bulunur.
+Sekiz dersin katalog bağlantıları 14 haftalık çalışma alanına gider. Her haftada konu anlatımı, örnek, uygulama, öz değerlendirme ve tarayıcıda saklanan kişisel ilerleme araçları; ayrıca her ders için 14 soruluk süreli, açıklamalı sınav provası bulunur.
 
 - [Veri Tabanı I · 14 haftalık çalışma alanı](https://serkan-akan.github.io/Veritabani_1.github.io/)
 - [Nesne Tabanlı Programlama I · 14 haftalık çalışma alanı](https://serkan-akan.github.io/NesneTabanliProgramlama1/)
