@@ -4,7 +4,7 @@
 
 ## Öğrenci portalı
 
-[10 derslik kataloğu aç](https://serkan-akan.github.io/internetprogramciligi2.github.io/)
+[10 derslik kataloğu aç](https://serkan-akan.github.io/)
 
 Sekiz dersin katalog bağlantıları 14 haftalık çalışma alanına gider. Her haftada konu anlatımı, örnek, uygulama, öz değerlendirme ve tarayıcıda saklanan kişisel ilerleme araçları; ayrıca her ders için 14 soruluk süreli, açıklamalı sınav provası bulunur.
 
